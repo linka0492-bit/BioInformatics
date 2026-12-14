@@ -4,7 +4,7 @@
 
 ## Запуск
 1. `pip install -r requirements.txt`
-2. Положите `Polymorphismy_test_set.xls` (или .xlsx) в `data/`.
+2. Данные `Polymorphismy_test_set.xls` находятся в `data/`.
 3. По порядку:
    ```
    python 01_prepare_data.py                      # очистка -> data/clean.csv, results/*
