@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.3
+matplotlib
+openpyxl
+xlrd>=2.0.1   # только для чтения старого формата .xls
